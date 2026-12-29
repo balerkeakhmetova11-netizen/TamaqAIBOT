@@ -1,0 +1,10 @@
+{
+  "Ресторан 1": [
+    {"name": "Салат с курицей", "price": 1800, "pp": true, "available": true},
+    {"name": "Бургер", "price": 2200, "pp": false, "available": true}
+  ],
+  "Ресторан 2": [
+    {"name": "Рыба на пару", "price": 2900, "pp": true, "available": true},
+    {"name": "Пицца", "price": 3200, "pp": false, "available": false}
+  ]
+}
